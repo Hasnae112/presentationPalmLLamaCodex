@@ -1,6 +1,6 @@
 # Mini-PaLM: a small decoder-only Transformer from scratch
 
-A educational, character-level language model written in **PyTorch**, inspired by the building blocks of Google's PaLM (RMSNorm, SwiGLU, causal self-attention). It comes with a training script and a **Streamlit app** to explore generation, next-character probabilities, training curves and inference speed.
+An educational, character-level language model written in **PyTorch**, inspired by the building blocks of Google's PaLM (RMSNorm, SwiGLU, causal self-attention). It comes with a training script and a **Streamlit app** to explore generation, next-character probabilities, training curves and inference speed.
 
 > Academic project (ENSAH, Deep Learning course). Slides: [`présentationDeepLearning.pptx`](présentationDeepLearning.pptx). Code: [`implementation/`](implementation).
 
